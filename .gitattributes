@@ -1,5 +1,0 @@
-# Git LFS configuration for large files
-*.h5 filter=lfs diff=lfs merge=lfs -text
-ls-file filter=lfs diff=lfs merge=lfs -text
-*.tflite filter=lfs diff=lfs merge=lfs -text
-*.onnx filter=lfs diff=lfs merge=lfs -text
